@@ -1,0 +1,583 @@
+/* ================================
+   BASIC RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   PAGE
+================================ */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #1f2937;
+    min-height: 100vh;
+}
+
+/* ================================
+   MAIN PAGE
+================================ */
+
+.internship-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+/* ================================
+   INTRODUCTION
+================================ */
+
+.intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.task-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6366f1;
+    margin-bottom: 10px;
+}
+
+.intro-text {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.intro h1 {
+    font-size: 42px;
+    color: #111827;
+}
+
+/* ================================
+   INTERNSHIP CARDS
+================================ */
+
+.internship-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+
+.internship-card {
+    background: #ffffff;
+    padding: 30px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+    transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.internship-card h2 {
+    font-size: 24px;
+    color: #111827;
+    margin-bottom: 6px;
+}
+
+
+.program-type {
+    font-size: 14px;
+    color: #6366f1;
+    font-weight: 600;
+    margin-bottom: 22px;
+}
+
+.internship-details {
+    list-style: none;
+    margin-bottom: 25px;
+}
+
+.internship-details li {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+.internship-details strong {
+    color: #374151;
+}
+
+.details-btn {
+    display: inline-block;
+
+    padding: 11px 20px;
+
+    background: #6366f1;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.details-btn:hover {
+    background: #4f46e5;
+    transform: translateY(-2px);
+}
+
+/* ================================
+   DETAIL ICONS
+================================ */
+
+.internship-details li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.internship-details li i {
+    width: 18px;
+    color: #6366f1;
+    font-size: 15px;
+}
+
+.internship-details li strong {
+    margin-right: 4px;
+}
+
+/* ================================
+   DETAILS MODAL
+================================ */
+
+.modal {
+    position: fixed;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(15, 23, 42, 0.65);
+
+    display: none;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    z-index: 1000;
+}
+
+
+.modal-content {
+    position: relative;
+
+    width: 100%;
+    max-width: 500px;
+
+    background: #ffffff;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+
+    animation: modalOpen 0.25s ease;
+}
+
+
+.modal-close {
+    position: absolute;
+
+    top: 15px;
+    right: 18px;
+
+    border: none;
+    background: transparent;
+
+    font-size: 28px;
+
+    color: #64748b;
+
+    cursor: pointer;
+}
+
+
+.modal-close:hover {
+    color: #111827;
+}
+
+
+.modal-content h2 {
+    font-size: 26px;
+    color: #111827;
+
+    margin-bottom: 6px;
+}
+
+
+#modal-program {
+    color: #6366f1;
+
+    font-weight: 600;
+
+    margin-bottom: 25px;
+}
+
+
+.modal-details {
+    margin-bottom: 25px;
+}
+
+
+.modal-details p {
+    margin-bottom: 14px;
+
+    color: #64748b;
+}
+
+
+.modal-details strong {
+    color: #374151;
+}
+
+
+.apply-btn {
+    display: inline-block;
+
+    padding: 11px 22px;
+
+    background: #6366f1;
+    color: #ffffff;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+
+.apply-btn:hover {
+    background: #4f46e5;
+
+    transform: translateY(-2px);
+}
+
+
+@keyframes modalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+/* =================================
+   APPLICATION FORM
+================================= */
+
+.application-section {
+    margin-top: 70px;
+    padding: 50px 20px;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e5e7eb;
+}
+
+
+.application-container {
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+
+.application-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+
+.application-header h2 {
+    font-size: 30px;
+    color: #111827;
+
+    margin-bottom: 10px;
+}
+
+
+.application-header p:last-child {
+    color: #64748b;
+}
+
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    color: #374151;
+}
+
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+
+    width: 100%;
+
+    padding: 12px 14px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-family: inherit;
+
+    outline: none;
+
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+
+.form-group textarea {
+    resize: vertical;
+}
+
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+
+    border-color: #6366f1;
+
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+
+.submit-application-btn {
+
+    width: 100%;
+
+    padding: 13px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #6366f1;
+
+    color: #ffffff;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+
+.submit-application-btn:hover {
+
+    background: #4f46e5;
+
+    transform: translateY(-2px);
+}
+
+
+.success-message {
+
+    display: none;
+
+    margin-top: 20px;
+
+    padding: 14px;
+
+    border-radius: 8px;
+
+    background: #ecfdf5;
+
+    color: #047857;
+
+    text-align: center;
+
+    font-weight: 600;
+}
+
+/* =================================
+   RESPONSIVE DESIGN
+================================= */
+
+/* Tablet */
+@media (max-width: 768px) {
+
+    .internship-container {
+        grid-template-columns: 1fr;
+    }
+
+    .internship-card {
+        padding: 25px;
+    }
+
+    .application-section {
+        padding: 40px 18px;
+    }
+
+    .application-header h2 {
+        font-size: 26px;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 480px) {
+
+    .internship-card {
+        padding: 20px;
+    }
+
+    .internship-card h2 {
+        font-size: 21px;
+    }
+
+    .application-section {
+        margin-top: 40px;
+        padding: 30px 15px;
+    }
+
+    .application-header h2 {
+        font-size: 23px;
+    }
+
+    .modal-content {
+        padding: 25px 20px;
+    }
+
+    .modal-content h2 {
+        font-size: 22px;
+    }
+
+    .details-btn,
+    .apply-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+}
+
+/* =================================
+   INTERNSHIP CARD HOVER EFFECT
+================================= */
+
+.internship-card {
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+.internship-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.12);
+
+    border-color: #6366f1;
+}
+
+/* =================================
+   DETAILS BUTTON HOVER
+================================= */
+
+.details-btn {
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.details-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* =================================
+   APPLY BUTTON
+================================= */
+
+.apply-btn {
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.apply-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* =================================
+   SUBMIT BUTTON
+================================= */
+
+.submit-application-btn {
+    transition:
+        background-color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.submit-application-btn:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 6px 15px rgba(0, 0, 0, 0.15);
+}

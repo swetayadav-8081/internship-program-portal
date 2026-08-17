@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Programs</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+</head>
+
+<body>
+
+    <main class="internship-page">
+
+        <!-- Introduction -->
+        <section class="intro">
+
+            <p class="task-label">Task 1</p>
+
+            <p class="intro-text">
+                Explore Our Internship Opportunities
+            </p>
+
+            <h1>Internship Programs</h1>
+
+        </section>
+
+
+        <!-- Internship Programs -->
+        <section class="internship-container">
+            <article class="internship-card">
+
+                <h2>Web Development</h2>
+
+                <p class="program-type">
+                    Internship Program
+                </p>
+
+                <ul class="internship-details">
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <strong>Duration:</strong>
+                        1 month / 2 months
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Location:</strong>
+                        Virtual
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <strong>Stipend:</strong>
+                        -
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-calendar"></i>
+                        <strong>Start Date:</strong>
+                        05/11/2023
+                    </li>
+
+                </ul>
+
+                <a href="#" class="details-btn">
+                    View Details
+                </a>
+
+            </article>
+            <article class="internship-card">
+
+                <h2>App Development</h2>
+
+                <p class="program-type">
+                    Internship Program
+                </p>
+
+                <ul class="internship-details">
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <strong>Duration:</strong>
+                        1 month / 2 months
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Location:</strong>
+                        Virtual
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <strong>Stipend:</strong>
+                        -
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-calendar"></i>
+                        <strong>Start Date:</strong>
+                        05/11/2023
+                    </li>
+
+                </ul>
+
+                <a href="#" class="details-btn">
+                    View Details
+                </a>
+
+            </article>
+
+
+            <article class="internship-card">
+
+                <h2>Python Programming</h2>
+
+                <p class="program-type">
+                    Internship Program
+                </p>
+
+                <ul class="internship-details">
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <strong>Duration:</strong>
+                        1 month / 2 months
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Location:</strong>
+                        Virtual
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <strong>Stipend:</strong>
+                        -
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-calendar"></i>
+                        <strong>Start Date:</strong>
+                        05/11/2023
+                    </li>
+
+                </ul>
+
+                <a href="#" class="details-btn">
+                    View Details
+                </a>
+
+            </article>
+
+
+            <article class="internship-card">
+
+                <h2>Java Programming</h2>
+
+                <p class="program-type">
+                    Internship Program
+                </p>
+
+                <ul class="internship-details">
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <strong>Duration:</strong>
+                        1 month / 2 months
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Location:</strong>
+                        Virtual
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-money-bill-wave"></i>
+                        <strong>Stipend:</strong>
+                        -
+                    </li>
+
+                    <li>
+                        <i class="fa-regular fa-calendar"></i>
+                        <strong>Start Date:</strong>
+                        05/11/2023
+                    </li>
+
+                </ul>
+
+                <a href="#" class="details-btn">
+                    View Details
+                </a>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Internship Details Modal -->
+
+    <div class="modal" id="details-modal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="modal-close">
+                &times;
+            </button>
+
+            <h2 id="modal-title">
+                Internship Details
+            </h2>
+
+            <p id="modal-program">
+                Internship Program
+            </p>
+
+            <div class="modal-details">
+
+                <p>
+                    <strong>Duration:</strong>
+                    <span id="modal-duration"></span>
+                </p>
+
+                <p>
+                    <strong>Location:</strong>
+                    <span id="modal-location"></span>
+                </p>
+
+                <p>
+                    <strong>Stipend:</strong>
+                    <span id="modal-stipend"></span>
+                </p>
+
+                <p>
+                    <strong>Start Date:</strong>
+                    <span id="modal-date"></span>
+                </p>
+
+            </div>
+
+            
+            <button type="button" class="apply-btn" id="apply-btn">
+                Apply Now
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- =========================================
+        APPLICATION FORM
+    ========================================= -->
+
+    <section class="application-section" id="application-section">
+
+        <div class="application-container">
+
+            <div class="application-header">
+
+                <p class="task-label">
+                    Internship Application
+                </p>
+
+                <h2>Apply for an Internship</h2>
+
+                <p>
+                    Fill in your details to submit your internship application.
+                </p>
+
+            </div>
+
+
+            <form id="application-form">
+
+                <!-- Full Name -->
+
+                <div class="form-group">
+
+                    <label for="applicant-name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="applicant-name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <label for="applicant-email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="applicant-email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="form-group">
+
+                    <label for="applicant-phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="applicant-phone"
+                        name="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Internship -->
+
+                <div class="form-group">
+
+                    <label for="selected-internship">
+                        Internship Program
+                    </label>
+
+                    <select
+                        id="selected-internship"
+                        name="internship"
+                        required
+                    >
+
+                        <option value="">
+                            Select an internship
+                        </option>
+
+                        <option value="Web Development">
+                            Web Development
+                        </option>
+
+                        <option value="App Development">
+                            App Development
+                        </option>
+
+                        <option value="Python Programming">
+                            Python Programming
+                        </option>
+
+                        <option value="Java Programming">
+                            Java Programming
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- Message -->
+
+                <div class="form-group">
+
+                    <label for="applicant-message">
+                        Why are you interested?
+                    </label>
+
+                    <textarea
+                        id="applicant-message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write a short message..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Submit -->
+
+                <button
+                    type="submit"
+                    class="submit-application-btn"
+                >
+                    Submit Application
+                </button>
+
+            </form>
+
+
+            <!-- Success Message -->
+
+            <div
+                class="success-message"
+                id="success-message"
+            >
+                <i class="fa-solid fa-circle-check"></i>
+
+                Application submitted successfully!
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+    
+
+</html>
